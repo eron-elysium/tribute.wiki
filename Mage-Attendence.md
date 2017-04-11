@@ -4,3 +4,4 @@
 |2017 Apr 04 | Onyxia | Analicious, Eron, Jingles, Joliette, Lexiie|
 |2017 Apr 07 | Ragnaros | Analicious, Eron, Fizzlestump, Jingles **\[Arcanist Boots\]**, Joliette, Lexiie|
 |2017 Apr 07 | Onyxia | Analicious, Eron, Jingles, Joliette, Lexiie|
+|2017 Apr 10 | Onyxia | Analicious, Eron, Joliette, Lexiie |
