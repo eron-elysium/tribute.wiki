@@ -1,5 +1,5 @@
 | Date | Raid | Mages |
-| --- | --- | --- | --- |
+| --- | --- | --- 
 |2017 Apr 04 | Ragnaros | Analicious, Cernie, Eron, Fizzlestump, Joliette, Lexiie|
 |2017 Apr 04 | Onyxia | Analicious, Eron, Jingles, Joliette, Lexiie|
 |2017 Apr 07 | Ragnaros | Analicious, Eron, Fizzlestump, Jingles **\[Arcanist Boots\]**, Joliette, Lexiie|
