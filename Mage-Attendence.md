@@ -8,3 +8,4 @@
 |2017 Apr 14 | Ragnaros | Analicious **\[Arcanist Boots, Arcanist Robe, Netherwind Pants\]**, Cernie, Eron, Fizzlestump, Joliette, Lexiie **\[Arcanist Leggings\]** |
 |2017 Apr 18 | Onyxia | Analicious **\[Netherwind Crown\]**, Eron, Jingles, Joliette, Lexiie **\[Netherwind Crown\]** |
 |2017 Apr 21 | Ragnaros | Analicious, Eron, Gumbanski, Hammy, Joliette **\[Arcanist Crown\]**, Lexiie **\[Arcanist Mantle\]**, Midgetmaid |
+|2017 Apr 21 | Onyxia | Analicious, Eron, Hammy **\[Netherwind Crown\]**, Joliette, Lexiie |
