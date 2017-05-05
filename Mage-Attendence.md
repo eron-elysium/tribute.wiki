@@ -10,4 +10,5 @@
 |2017 Apr 21 | Ragnaros | Analicious, Eron, Gumbanski, Hammy, Joliette **\[Arcanist Crown\]**, Lexiie **\[Arcanist Mantle\]**, Midgetmaid |
 |2017 Apr 21 | Onyxia | Analicious, Eron, Hammy **\[Netherwind Crown\]**, Joliette, Lexiie |
 |2017 Apr 28 | Ragnaros | Analicious*, Eron, Gumbanski, Hammy, Lyanna |
-|2017 Apr 28 | Onyxia | Analicious, Eron, Hammy, Gumbanski **\[Netherwind Crown\]** |
+|2017 Apr 28 | Onyxia | Analicious, Eron, Gumbanski **\[Netherwind Crown\]**, Hammy |
+|2017 May 05 | Ragnaros | Eron, Gumbanski, Hammy **\[Netherwind Pants\]**, Joliette, Lyanna |
