@@ -13,3 +13,5 @@
 |2017 Apr 28 | Onyxia | Analicious, Eron, Gumbanski **\[Netherwind Crown\]**, Hammy |
 |2017 May 05 | Ragnaros | Eron, Gumbanski, Hammy **\[Netherwind Pants\]**, Joliette, Lyanna |
 |2017 May 05 | Onyxia | Eron, Hammy, Joliette, Lyanna |
+|2017 May 09 | Onyxia | |
+|2017 May 12 | Ragnaros | Drpimpolho **[Arcanist Gloves], Eron **\[Arcanist Boots\]**, Gumbanski **\[Arcanist Bindings\]**, Hammy, Joliette **\[Arcanist Belt\]**, Kotis, Lyanna |
