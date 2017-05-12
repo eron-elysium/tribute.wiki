@@ -15,3 +15,4 @@
 |2017 May 05 | Onyxia | Eron, Hammy, Joliette, Lyanna |
 |2017 May 09 | Onyxia | Chillary, Crepsucule, Drpimpolho, Eron, Joliette **\[Netherwind Crown\]**, Lyanna |
 |2017 May 12 | Ragnaros | Chillary, Drpimpolho **\[Arcanist Gloves\]**, Eron **\[Arcanist Boots\]**, Gumbanski **\[Arcanist Bindings\]**, Hammy, Joliette **\[Arcanist Belt\]**, Kotis, Lyanna |
+|2017 May 12 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Kotis, Lyanna |
