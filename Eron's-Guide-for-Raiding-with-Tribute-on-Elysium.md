@@ -1,6 +1,6 @@
 Our current goal is to get our Onyxia and Molten Core clears as efficient as possible.  We want to 1-shot Onyxia every time and clear MC in 90 minutes.  These are the things you can do to help:
 
-  * Be on time!  We raid at 18:30 PST (3:30 server time).
+  * Be on time!  We raid at 19:00 PST (4:00 server time).
   * Kill stuff fast.  We are mages - our primary job is to make things die quickly.
   * Have a decent spec for raiding.  **[Improved Frostbolt]**, **[Elemental Precision]**, and **[Ice Shards]** are all pretty much required.  This is the best damage spec for raiding right now:  http://db.vanillagaming.org/?talent#oi0E0ocquZVA0c0r.  We will also need to make sure to always have at least one mage with **[Winter's Chill]**.
   * Get your pre-raid best in slot gear.  There's a huge difference in damage output between a mage just hitting 60 and a mage who has spent the time to obtain the best items for each slot.  You will find that many of these items remain with you for months so they are well worth the effort to obtain.  The following is written specifically for patch 1.3 as it exists on Elysium.
@@ -36,9 +36,10 @@ Our current goal is to get our Onyxia and Molten Core clears as efficient as pos
     * **[\[Flask of Supreme Power\]](http://db.vanillagaming.org/?item=13512)**:  This is very expensive (more than 100 gold).  You're going beyond the call of duty if you bring one of these to the raid but we'll all appreciate it.  Be sure to save it for when you know we will be getting at least a few attempts in on a boss that isn't on farm.
     * **[\[Crystal Force\]](http://db.vanillagaming.org/?item=11563)**: This is very easy to obtain and will be worth it for long fights where you run out of mana.
     * **[\[Runn Tum Tuber Surprise\]](http://db.vanillagaming.org/?item=18254)**:  This is the best food for mages and relatively easy to obtain.
+    * **[\[Elixir of Greater Intellect\]](http://db.vanillagaming.org/?item=9179)**:  Relatively cheap at the AH.
     * **[\[Greater Fire Protection Potion\]](http://db.vanillagaming.org/?item=13457)**:  We need these for Ragnaros only.
   * General raiding
-     * Be on time!  We raid at 18:30 PST (3:30 server time).
+     * Be on time!  We raid at 19:00 PST (4:00 server time).
      * Priests, Hunters, Warlocks, Druids, and Paladins are entitled to be buffed with **[Arcane Intellect]** or **[Arcane Brilliance]** at all times.  Each mage will be assigned to a class or two.  It will be your job to make sure that everyone you have been assigned to is properly buffed.  When someone is resurrected or joins late - buff them.
      *  Be as alert for trash as you are for the other bosses on farm.  We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golemagg is actually **less** important than trash is in terms of how much attention it requires from you.
   * Know the fights
