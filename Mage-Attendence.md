@@ -1,6 +1,6 @@
 | Date | Raid | Mages |
 | --- | --- | --- 
-|2017 May 23 | Golemag | Drpimpolho, Eron, Hammy, Joliette, Kotis, Lyanna **\[Arcanist Boots\]** |
+|2017 May 23 | Golemag | Crepuscule, Drpimpolho, Eron, Hammy, Joliette, Kotis, Lyanna **\[Arcanist Boots\]** |
 |2017 May 19 | Onyxia | Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Kotis, Lyanna **\[Netherwind Crown\]** |
 |2017 May 19 | Ragnaros | Drpimpolho, Eron **\[Arcanist Crown\]**, Gumbanski, Hammy **\[Arcanist Belt\]**, Joliette, Kotis, Lyanna |
 |2017 May 12 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Kotis, Lyanna |
