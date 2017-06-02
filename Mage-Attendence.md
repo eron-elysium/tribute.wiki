@@ -1,5 +1,7 @@
 | Date | Raid | Mages |
-| --- | --- | --- 
+| --- | --- | ---
+|2017 Jun 02 | Onyxia | Drpimpolho, Eron, Hammy, Joliette, Kotis |
+|2017 Jun 02 | Ragnaros | Drpimpolho, Eron, Hammy **\[Arcanist Crown\]** **\[Arcanist Robes\]**, Joliette, Kotis **\[Arcanist Boots\]** |
 |2017 May 26 | Onyxia | Drpimpolho, Eron, Hammy, Joliette, Kotis |
 |2017 May 26 | Ragnaros | Drpimpolho **\[Arcanist Leggings\]**, Eron, Hammy, Joliette, Kotis **\[Arcanist Robe\]** |
 |2017 May 23 | Onyxia | Drpimpolho, Eron, Hammy, Joliette, Kotis, Lyanna |
