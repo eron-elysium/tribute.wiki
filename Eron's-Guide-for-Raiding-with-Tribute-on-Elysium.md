@@ -75,4 +75,4 @@ Our current goal is to get our Onyxia and Molten Core clears as efficient as pos
   * Optimize Your Gear:  Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `damage = (446.5 + 0.814 * (185 + damage from gear)) * (1 + crit) * (1 - miss)`.
     * 185 is from flask and arcane elixir.
     * With 3/3 elemental precision miss will start at 0.11 and go down as you add +hit gear. (vs. raid bosses).
-    * Basically - the more +damage you get the more valuable crit gets.  With current BIS, one crit is worth about 10 spell damage (with flask/arcane elixir).
+    * Basically - the more spell damage you get the more valuable crit or hit get relative to spell damage.  With current BIS, one crit is worth about 10 spell damage (with flask/arcane elixir).
