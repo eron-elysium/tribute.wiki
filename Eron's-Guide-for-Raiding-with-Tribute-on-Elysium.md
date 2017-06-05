@@ -72,7 +72,7 @@ Our current goal is to get our Onyxia and Molten Core clears as efficient as pos
        * Main Phase:  Nuke Ragnaros as hard as you can. If you find yourself flying through the air use **[Blink]** to land quickly and reset your position.  Use **[Fire Ward]** to mitigate damage.
        * Sons Phase:  After 3 minutes Ragnaros will submerge and several **Son of Flame** spawns will appear.  Let the tanks collect **Son of Flame** spawns before you use **[Blizzard]** and **[Frostbolt]** to kill them. Ideally we quickly kill all but one, then kill the last just as Ragnaros reappears 90 seconds after he submerges.  Don't kill the last son too soon or Ragnaros will reemerge sooner.
 
-  * Optimizing Your Gear:  Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `damage = (446.5 + 0.814 * (185 + damage from gear)) * (1 + crit) * (1 - miss)`.
+  * Optimize Your Gear:  Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `damage = (446.5 + 0.814 * (185 + damage from gear)) * (1 + crit) * (1 - miss)`.
     * 185 is from flask and arcane elixir.
     * With 3/3 elemental precision miss will start at 0.11 and go down as you add +hit gear. (vs. raid bosses).
     * Basically - the more +damage you get the more valuable crit gets.  With current BIS, one crit is worth about 10 spell damage (with flask/arcane elixir).
