@@ -1,7 +1,7 @@
 | Date | Raid | Mages |
 | --- | --- | ---
-|2017 Jun 02 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Kotis **\[Netherwind Crown\]** |
-|2017 Jun 02 | Ragnaros | Chillary, Drpimpolho **\[Arcanist Boots\]**, Eron **\[Azuresong Mageblade\]**, Gumbanski, Hammy, Kotis |
+|2017 Jun 09 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Kotis **\[Netherwind Crown\]** |
+|2017 Jun 09 | Ragnaros | Chillary, Drpimpolho **\[Arcanist Boots\]**, Eron **\[Azuresong Mageblade\]**, Gumbanski, Hammy, Kotis |
 |2017 Jun 02 | Onyxia | Drpimpolho, Eron, Hammy, Joliette, Kotis **\[Netherwind Crown\]** |
 |2017 Jun 02 | Ragnaros | Drpimpolho, Eron, Hammy **\[Arcanist Crown, Arcanist Robes\]**, Joliette, Kotis **\[Arcanist Boots\]** |
 |2017 May 26 | Onyxia | Drpimpolho, Eron, Hammy, Joliette, Kotis |
