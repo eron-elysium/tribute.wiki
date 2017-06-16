@@ -1,6 +1,7 @@
 | Date | Raid | Mages |
 | --- | --- | ---
-|2017 Jun 16 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski **\[Arcanist Mantle\]**, Hammy, Joliette, Kotis **\[Arcanist Leggings\]** |
+|2017 Jun 16 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Joliette, Kotis |
+|2017 Jun 16 | Ragnaros | Chillary, Drpimpolho, Eron, Gumbanski **\[Arcanist Mantle\]**, Hammy, Joliette, Kotis **\[Arcanist Leggings\]** |
 |2017 Jun 13 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski |
 |2017 Jun 09 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Kotis |
 |2017 Jun 09 | Ragnaros | Chillary, Drpimpolho **\[Arcanist Boots\]**, Eron **\[Azuresong Mageblade\]**, Gumbanski, Hammy, Kotis |
