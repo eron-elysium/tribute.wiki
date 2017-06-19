@@ -4,7 +4,7 @@ I associated a "value" to every non-set item.  The reason for this is my recomme
 
 All mages are encouraged to contact me regarding their individual loot priorities.  If you are specifically interested in certain items let me know and I will make efforts to accommodate you with my recommendations.  Also I'd like for everyone to let me know if they have a preference for Netherwind or non-set armor.  8 piece Netherwind is a big deal and we'd like to efficiently grant the non-set armor to mages who won't be replacing them with Netherwind for the 8 piece bonus.  If you have no preferences on any of this that's perfectly fine.  I'll be looking out for you in the council regardless.
 
-Arcanist (all have 0 Value)
+Arcanist (all have 0 value)
 
 | Slot | Awardees |
 |---|---|
