@@ -13,7 +13,7 @@ Arcanist
 
 Netherwind
 
-| Slot | Awarded To |
+| Slot | Awardees |
 |---|---|
 | Head | Gumbanski, Hammy, Joliette, Kotis, Lyanna |
 | Shoulders | |
@@ -41,7 +41,7 @@ Non-set Items Available Jun 28
 
 Non-set Items Available in Blackwing Lair (launching near the end of July)
 
-| Item | Slot | Value | Stats | Awarded To |
+| Item | Slot | Value | Stats | Awardees |
 |---|---|---|---|---|
 | Staff of the Shadow Flame | Two Hands | 7 | 84 spell power, 2 crit, 29 int, 24 stam, 18 spirit |
 | Neltharion's Tear | Trinket | 5 | 44 spell power, 2 hit |
