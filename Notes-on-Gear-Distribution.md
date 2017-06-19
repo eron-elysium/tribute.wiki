@@ -1,3 +1,29 @@
+Arcanist
+
+| Slot | Awarded To |
+|---|---|
+| Head | Eron, Hammy, Joliette |
+| Shoulders | Gumbanski|
+| Chest | Hammy, Kotis |
+| Wrists | Gumbanski |
+| Hands | Drpimpolho |
+| Waist | Hammy, Joliette |
+| Legs | Drpimpolho, Kotis |
+| Feet | Drpimpolho, Eron, Kotis, Lyanna |
+
+Netherwind
+
+| Slot | Awarded To |
+|---|---|
+| Head | Gumbanski, Hammy, Joliette, Kotis, Lyanna |
+| Shoulders | |
+| Chest | |
+| Wrists | |
+| Hands | |
+| Waist | |
+| Legs | Eron, Hammy |
+| Feet | |
+
 Non-set Items Available Jun 28
 
 | Item | Slot | Value | Stats | Awarded To |
