@@ -1,6 +1,6 @@
 Arcanist
 
-| Slot | Awarded To |
+| Slot | Awardees |
 |---|---|
 | Head | Eron, Hammy, Joliette |
 | Shoulders | Gumbanski|
@@ -26,7 +26,7 @@ Netherwind
 
 Non-set Items Available Jun 28
 
-| Item | Slot | Value | Stats | Awarded To |
+| Item | Slot | Value | Stats | Awardees |
 |---|---|---|---|---|
 | Azuresong Mageblade | Main Hand | 4 | 40 spell power, 1 crit, 12 int, 7 stam | Eron
 | Talisman of Ephemeral Power | Trinket | 3 | on use 150 spell power for 15 seconds with 90 second cooldown |
