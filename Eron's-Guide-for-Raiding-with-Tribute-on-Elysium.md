@@ -78,6 +78,6 @@ Our current goal is to get our Onyxia and Molten Core clears as efficient as pos
     * Basically - the more spell damage you get the more valuable crit or hit get relative to spell damage.  With current BIS, one crit is worth about 10 spell damage (with flask/arcane elixir).
   * Use stop casting to increase your rate of frostbolts.  You can have a decent increase in damage by using a stop casting macro to start casting a frostbolt before your current frostbolt has finished casting.  The following macro will accomplish this:
 ```
-/script SpellStopCasting
+/script SpellStopCasting()
 /script cast Frostbolt
 ```
