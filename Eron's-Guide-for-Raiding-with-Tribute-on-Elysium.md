@@ -98,7 +98,7 @@ Your primary stats from gear will be crit, hit, and spell damage.  Intellect is 
   * 185 is from flask and arcane elixir.
   * With 3/3 elemental precision miss vs. raid bosses will start at 0.11 and go down as you add hit gear.
 
-Basically - the more spell damage you get the more valuable crit or hit get relative to spell damage.  With current BIS, one crit is worth about 10 spell damage (with flask/arcane elixir).
+Basically - the more spell damage you get the more valuable crit or hit get relative to spell damage.  With current BIS, one crit is worth about 7 spell damage (with flask/arcane elixir).
 
 # Use stop casting to increase your rate of frostbolts.
 
