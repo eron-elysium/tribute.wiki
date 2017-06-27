@@ -1,6 +1,6 @@
 Our current goal is to get our Onyxia and Molten Core clears as efficient as possible.  We want to 1-shot Onyxia every time and clear MC in 90 minutes.  These are the things you can do to help:
 
-# Be on time!
+## Be on time!
 
 We raid at 19:00 PST (4:00 server time).
 
@@ -42,7 +42,7 @@ There's a huge difference in damage output between a mage just hitting 60 and a 
 
  (note: the statistics from the vanillagaming website are from patch 1.12.  Elysium is currently on patch 1.3 so the stats for the items are different. You can see the current stats in game by deleting your "wdb" folder in your warcraft installation.)
 
-# Bring consumables to the raid.
+## Bring consumables to the raid.
 
   * **[\[Greater Mana potion\]](http://db.vanillagaming.org/?item=13444)**:  Use these for long fights.  Right now Ragnaros is probably the only fight which requires these if you are properly specced.
   * **[\[Greater Arcane Elixir\]](http://db.vanillagaming.org/?item=13454)**:  This is fairly easy to obtain and you should always have one ready for bosses that aren't on farm.
@@ -51,7 +51,7 @@ There's a huge difference in damage output between a mage just hitting 60 and a 
   * **[\[Runn Tum Tuber Surprise\]](http://db.vanillagaming.org/?item=18254)**:  This is the best food for mages and relatively easy to obtain.
   * **[\[Elixir of Greater Intellect\]](http://db.vanillagaming.org/?item=9179)**:  Relatively cheap at the AH.
   * **[\[Greater Fire Protection Potion\]](http://db.vanillagaming.org/?item=13457)**:  We need these for Ragnaros only.
-# Keep people buffed.
+## Keep people buffed.
 
 Priests, Hunters, Warlocks, Druids, and Paladins are entitled to be buffed with **[Arcane Intellect]** or **[Arcane Brilliance]** at all times.  Each mage will be assigned to a class or two.  It will be your job to make sure that everyone you have been assigned to is properly buffed.  When someone is resurrected or joins late - buff them.
 
@@ -61,7 +61,7 @@ The default UI makes monitoring your assigned class very easy.  Simply go to the
 
 We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golemagg is actually **less** important than trash is in terms of how much attention it requires from you.
 
-# Know the fights.
+## Know the fights.
    * **Onyxia**:
      * Phase 1: Doesn't matter how much damage you do here.  Use your wand to make sure that you have full mana when phase 2 starts.
      * Phase 2: We want to make this phase as short as possible.  Hit Onyxia as hard as you can.  AOE the whelps if they get out of hand.  Use **[Fire Ward]** to mitigate damage.  Always know Onyxia's location and blink out of the deep breath zone when you see it coming.
@@ -91,7 +91,7 @@ We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golem
      * Main Phase:  Nuke Ragnaros as hard as you can. If you find yourself flying through the air use **[Blink]** to land quickly and reset your position.  Use **[Fire Ward]** to mitigate damage.
      * Sons Phase:  After 3 minutes Ragnaros will submerge and several **Son of Flame** spawns will appear.  Let the tanks collect **Son of Flame** spawns before you use **[Blizzard]** and **[Frostbolt]** to kill them. Ideally we quickly kill all but one, then kill the last just as Ragnaros reappears 90 seconds after he submerges.  Don't kill the last son too soon or Ragnaros will reemerge sooner.
 
-# Optimize your gear.
+## Optimize your gear.
 
 Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `D = (446.5 + 0.814 * s) * (1 + c / 100) * (1 - m / 100)`.
 
@@ -106,7 +106,7 @@ A common question is how much to value increased spell damage versus increased c
 
 With current BIS one critical strike percentage is worth about 8 spell damage (with flask/arcane elixir) and one hit percentage is worth about 10.5 spell damage.  Here's a spreadsheet that lets you play around with the numbers: https://ethercalc.org/64o5pkat7mhb
 
-# Use stop casting to increase your rate of frostbolts.
+## Use stop casting to increase your rate of frostbolts.
 
 You can get a decent increase in damage by using a stop casting macro to start casting a frostbolt before your current frostbolt has finished casting.  This is what such a macro looks like:
 ```wow
