@@ -93,12 +93,18 @@ We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golem
 
 # Optimize your gear.
 
-Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `D = (446.5 + 0.814 * (185 + spell damage)) * (1 + crit) * (1 - miss)`.
+Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `D = (446.5 + 0.814 * s) * (1 + c / 100) * (1 - m / 100)`.
 
-  * 185 is from flask and arcane elixir.
-  * With 3/3 elemental precision miss vs. raid bosses will start at 0.11 and go down as you add hit gear.
+  * `s` is your bonus spell damage.
+  * `c` is your bonus critical strike percentage.
+  * `m` is your miss percentage.  With 3/3 elemental precision your miss percentage against raid bosses will start at `11` and go down as you add hit gear.
 
-Basically - the more spell damage you get the more valuable crit or hit get relative to spell damage.  With current BIS, one crit is worth about 8 spell damage (with flask/arcane elixir).
+A common question is how much to value increased spell damage versus increased critical strike percentage.  The answer is that this depends on your current gear.  The more spell damage you have the more critical strike percentage is worth and vice versa.  You can do some fun math with the above formula to get a precise answer given your current gear: 
+
+  * [Value of one critical strike percentage in spell power](https://www.wolframalpha.com/input/?i=(d%2Fdx+(446.5+%2B+0.814+*+s)+*+(1+%2B+(c+%2B+x)+%2F+100))+%2F+(d%2Fdy+(446.5+%2B+0.814+*+(s+%2B+y))+*+(1+%2B+c+%2F+100)))
+  * [Value of one hit percentage in spell power](https://www.wolframalpha.com/input/?i=(d%2Fdx+(446.5+%2B+0.814+*+s)+*+(1+-+(m+-+x)+%2F+100))+%2F+(d%2Fdy+(446.5+%2B+0.814+*+(s+%2B+y))+*+(1+-+m+%2F+100)))
+
+With current BIS one critical strike percentage is worth about 8 spell damage (with flask/arcane elixir) and one hit percentage is worth about 9 spell damage.
 
 # Use stop casting to increase your rate of frostbolts.
 
