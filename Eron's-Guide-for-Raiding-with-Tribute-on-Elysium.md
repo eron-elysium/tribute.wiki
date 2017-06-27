@@ -113,4 +113,4 @@ You can get a decent increase in damage by using a stop casting macro to start c
 /script SpellStopCasting()
 /cast Frostbolt
 ```
-Getting this right is a little tricky.  If you start the next frostbolt too soon, you will cancel the frostbolt you are currently casting which will obviously cause more harm than good.  I have approximately 140ms of latency and find that starting starting the next frostbolt when the current frostbolt is about 90% done is my sweet spot.  Yours will vary based on your latency.  A good place to practice (and farm some gold) is with the Stone Guardians in Un'goro Crater.
+Getting this right is a little tricky.  If you start the next frostbolt too soon, you will cancel the frostbolt you are currently casting which will obviously cause more harm than good.  I have approximately 140ms of latency and find that starting the next frostbolt when the current frostbolt is about 90% done is my sweet spot.  Yours will vary based on your latency.  A good place to practice (and farm some gold) is with the Stone Guardians in Un'goro Crater.
