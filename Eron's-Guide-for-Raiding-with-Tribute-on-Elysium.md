@@ -104,7 +104,7 @@ A common question is how much to value increased spell damage versus increased c
   * [Value of one critical strike percentage in spell power](https://www.wolframalpha.com/input/?i=(d%2Fdx+(446.5+%2B+0.814+*+s)+*+(1+%2B+(c+%2B+x)+%2F+100))+%2F+(d%2Fdy+(446.5+%2B+0.814+*+(s+%2B+y))+*+(1+%2B+c+%2F+100)))
   * [Value of one hit percentage in spell power](https://www.wolframalpha.com/input/?i=(d%2Fdx+(446.5+%2B+0.814+*+s)+*+(1+-+(m+-+x)+%2F+100))+%2F+(d%2Fdy+(446.5+%2B+0.814+*+(s+%2B+y))+*+(1+-+m+%2F+100)))
 
-With current BIS one critical strike percentage is worth about 8 spell damage (with flask/arcane elixir) and one hit percentage is worth about 10.5 spell damage.  Here's a spreadsheet that lets you play around with the numbers: https://ethercalc.org/64o5pkat7mhb
+With current BIS and full buffs one critical strike percentage is worth about 8 spell damage and one hit percentage is worth about 11 spell damage.  Here's a spreadsheet that lets you play around with the numbers: https://ethercalc.org/64o5pkat7mhb
 
 ## Use stop casting to increase your rate of frostbolts.
 
