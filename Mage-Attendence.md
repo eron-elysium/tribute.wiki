@@ -1,5 +1,6 @@
 | Date | Raid | Mages |
 | --- | --- | ---
+|2017 Jun 27 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Lyanna |
 |2017 Jun 23 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Kotis |
 |2017 Jun 23 | Ragnaros | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Kotis |
 |2017 Jun 16 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Joliette, Kotis |
