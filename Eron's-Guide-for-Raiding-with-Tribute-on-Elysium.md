@@ -96,7 +96,7 @@ We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golem
 Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `D = (446.5 + 0.814 * s) * (1 + c / 100) * (1 - m / 100)`.
 
   * `s` is your bonus spell damage.
-  * `c` is your bonus critical strike percentage.
+  * `c` is your critical strike percentage.  The formula for this is `2 + intellect / 59.5 + crit from gear`
   * `m` is your miss percentage.  With 3/3 elemental precision your miss percentage against raid bosses will start at 11 and go down as you add hit gear.
 
 A common question is how much to value increased spell damage versus increased critical strike percentage.  The answer is that this depends on your current gear.  The more spell damage you have the more critical strike percentage is worth and vice versa.  You can do some fun math with the above formula to get a precise answer given your current gear: 
