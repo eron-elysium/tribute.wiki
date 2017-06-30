@@ -10,12 +10,12 @@ Arcanist (all have 0 value)
 |---|---|
 | Head | Eron, Hammy, Joliette |
 | Shoulders | Gumbanski|
-| Chest | Hammy, Kotis |
+| Chest | Chillary, Hammy, Kotis |
 | Wrists | Gumbanski |
 | Hands | Drpimpolho |
 | Waist | Hammy, Joliette |
 | Legs | Drpimpolho, Kotis |
-| Feet | Drpimpolho, Eron, Kotis, Lyanna |
+| Feet | Chillary, Drpimpolho, Eron, Kotis, Lyanna |
 
 Netherwind (all have 1 value)
 
