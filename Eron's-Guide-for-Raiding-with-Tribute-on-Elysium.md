@@ -21,7 +21,7 @@ There's a huge difference in damage output between a mage just hitting 60 and a 
   * Neck: **[\[Tempest Talisman\]](http://db.vanillagaming.org/?item=18317)**
   * Shoulders: **[\[Boreal Mantle\]](http://db.vanillagaming.org/?item=11782)**
     * Enchant: **[\[Flame Mantle of the Dawn\]](http://db.vanillagaming.org/?item=18169)**
-  * Back: **[\[Amplifying Cloak\]](http://db.vanillagaming.org/?item=18350)**, **[\[Stormpike Sage's Cloak\]](http://db.vanillagaming.org/?item=19086), **[\[Heliotrope Cloak\]](http://db.vanillagaming.org/?item=18496)**, or **[\[Chromatic Cloak\]](http://db.vanillagaming.org/?item=18509)**
+  * Back: **[\[Amplifying Cloak\]](http://db.vanillagaming.org/?item=18350)**, **[\[Stormpike Sage's Cloak\]](http://db.vanillagaming.org/?item=19086)**, **[\[Heliotrope Cloak\]](http://db.vanillagaming.org/?item=18496)**, or **[\[Chromatic Cloak\]](http://db.vanillagaming.org/?item=18509)**
     * Enchant: **[\[Fire Resistance\]](http://db.vanillagaming.org/?spell=13657)**
   * Chest: **[\[Robe of the Archmage\]](http://db.vanillagaming.org/?item=14152)**, **[\[Freezing Lich Robes\]](http://db.vanillagaming.org/?item=14340)**, or **[\[Robe of Winter Night\]](http://db.vanillagaming.org/?item=14136)**
     * Enchant: **[\[Stats\]](http://db.vanillagaming.org/?spell=13941)** or **[\[Greater Stats\]](http://db.vanillagaming.org/?spell=20025)**
