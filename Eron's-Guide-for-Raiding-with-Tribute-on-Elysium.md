@@ -14,7 +14,7 @@ We are mages - our primary job is to make things die quickly.
 
 ## Get your pre-raid best in slot gear.
 
-There's a huge difference in damage output between a mage just hitting 60 and a mage who has spent the time to obtain the best items for each slot.  You will find that many of these items remain with you for months so they are well worth the effort to obtain.  The following is written specifically for patch 1.3 as it exists on Elysium.
+There's a huge difference in damage output between a mage just hitting 60 and a mage who has spent the time to obtain the best items for each slot.  You will find that many of these items remain with you for months so they are well worth the effort to obtain.  The following is written specifically for patch 1.5 as it exists on Elysium.
 
   * Head: **[\[Crimson Felt Cap\]](http://db.vanillagaming.org/?item=18727)** or **[\[Green Lens of Frozen Wrath\]](http://db.vanillagaming.org/?item=10504)**
     * Enchant: **[\[Arcanum of Focus\]](http://db.vanillagaming.org/?item=18330)**
