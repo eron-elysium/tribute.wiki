@@ -37,7 +37,7 @@ There's a huge difference in damage output between a mage just hitting 60 and a 
   * Trinkets: **[\[Eye of the Beast\]](http://db.vanillagaming.org/?item=13968)** and **[\[Briarwood Reed\]](http://db.vanillagaming.org/?item=12930)**
   * 2 Handed Weapon: **[\[Rod of the Ogre Magi\]](http://db.vanillagaming.org/?item=18534)**
     * Enchant: **[\[Major Intellect\]](http://db.vanillagaming.org/?spell=20036)**
-  * 1 Handed Weapon and Offhand: **[\[Inventor's Focal Sword\]](http://db.vanillagaming.org/?item=17719)** and **[\[Spirit of Aquementas\]](http://db.vanillagaming.org/?item=11904)** or **[\[Tome of the Ice Lord\]](http://db.vanillagaming.org/?item=19086)**
+  * 1 Handed Weapon and Offhand: **[\[Inventor's Focal Sword\]](http://db.vanillagaming.org/?item=17719)** and **[\[Spirit of Aquementas\]](http://db.vanillagaming.org/?item=11904)** or **[\[Tome of the Ice Lord\]](http://db.vanillagaming.org/?item=19310)**
   * Wand: **[\[Wand of Biting Cold\]](http://db.vanillagaming.org/?item=19108)**
 
  (note: the statistics from the vanillagaming website are from patch 1.12.  Elysium is currently on patch 1.5 so the stats for the items are different. You can see the current stats in game by deleting your "wdb" folder in your warcraft installation.)
