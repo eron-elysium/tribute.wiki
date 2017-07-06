@@ -27,7 +27,7 @@ There's a huge difference in damage output between a mage just hitting 60 and a 
     * Enchant: **[\[Stats\]](http://db.vanillagaming.org/?spell=13941)** or **[\[Greater Stats\]](http://db.vanillagaming.org/?spell=20025)**
   * Wrist: **[\[Sublime Wristguards\]](http://db.vanillagaming.org/?item=18497)**
     * Enchant: **[\[Greater Intellect\]](http://db.vanillagaming.org/?spell=20008)**
-  * Hands: **[\[Gloves of Spell Mastery\]](http://db.vanillagaming.org/?item=14146)**, **[\[Hands of Power\]](http://db.vanillagaming.org/?item=13253)**, or **[\[Knight-Lieutenant's Silk Gloves\]](http://db.vanillagaming.org/?item=16391)**
+  * Hands: **[\[Hands of Power\]](http://db.vanillagaming.org/?item=13253)**, **[\[Gloves of Spell Mastery\]](http://db.vanillagaming.org/?item=14146)**, or **[\[Knight-Lieutenant's Silk Gloves\]](http://db.vanillagaming.org/?item=16391)**
   * Waist: **[\[Stormpike Cloth Girdle\]](http://db.vanillagaming.org/?item=19094)**, **[\[Oddly Magical Belt\]](http://db.vanillagaming.org/?item=18475)**, or **[\[Belt of the Archmage\]](http://db.vanillagaming.org/?item=18405)**
   * Legs: **[\[Skyshroud Leggings\]](http://db.vanillagaming.org/?item=13170)**
     * Enchant: **[\[Arcanum of Focus\]](http://db.vanillagaming.org/?item=18330)**
