@@ -16,19 +16,19 @@ We are mages - our primary job is to make things die quickly.
 
 There's a huge difference in damage output between a mage just hitting 60 and a mage who has spent the time to obtain the best items for each slot.  You will find that many of these items remain with you for months so they are well worth the effort to obtain.  The following is written specifically for patch 1.3 as it exists on Elysium.
 
-  * Head: **[\[Spellpower Goggles Xtreme Plus\]](http://db.vanillagaming.org/?item=15999)**, **[\[Crown of the Ogre King\]](http://db.vanillagaming.org/?item=18526)** or **[\[Cap of the Scarlet Savant\]](http://db.vanillagaming.org/?item=12752)**
+  * Head: **[\[Crimson Felt Cap\]](http://db.vanillagaming.org/?item=18727)** or **[\[Green Lens of Frozen Wrath\]](http://db.vanillagaming.org/?item=10504)**
     * Enchant: **[\[Arcanum of Focus\]](http://db.vanillagaming.org/?item=18330)**
   * Neck: **[\[Tempest Talisman\]](http://db.vanillagaming.org/?item=18317)**
   * Shoulders: **[\[Boreal Mantle\]](http://db.vanillagaming.org/?item=11782)**
     * Enchant: **[\[Flame Mantle of the Dawn\]](http://db.vanillagaming.org/?item=18169)**
-  * Back: **[\[Amplifying Cloak\]](http://db.vanillagaming.org/?item=18350)**, **[\[Heliotrope Cloak\]](http://db.vanillagaming.org/?item=18496)**, or **[\[Chromatic Cloak\]](http://db.vanillagaming.org/?item=18509)**
+  * Back: **[\[Amplifying Cloak\]](http://db.vanillagaming.org/?item=18350)**, **[\[Stormpike Sage's Cloak\]](http://db.vanillagaming.org/?item=19086), **[\[Heliotrope Cloak\]](http://db.vanillagaming.org/?item=18496)**, or **[\[Chromatic Cloak\]](http://db.vanillagaming.org/?item=18509)**
     * Enchant: **[\[Fire Resistance\]](http://db.vanillagaming.org/?spell=13657)**
   * Chest: **[\[Robe of the Archmage\]](http://db.vanillagaming.org/?item=14152)**, **[\[Freezing Lich Robes\]](http://db.vanillagaming.org/?item=14340)**, or **[\[Robe of Winter Night\]](http://db.vanillagaming.org/?item=14136)**
     * Enchant: **[\[Stats\]](http://db.vanillagaming.org/?spell=13941)** or **[\[Greater Stats\]](http://db.vanillagaming.org/?spell=20025)**
   * Wrist: **[\[Sublime Wristguards\]](http://db.vanillagaming.org/?item=18497)**
     * Enchant: **[\[Greater Intellect\]](http://db.vanillagaming.org/?spell=20008)**
   * Hands: **[\[Gloves of Spell Mastery\]](http://db.vanillagaming.org/?item=14146)**, **[\[Hands of Power\]](http://db.vanillagaming.org/?item=13253)**, or **[\[Knight-Lieutenant's Silk Gloves\]](http://db.vanillagaming.org/?item=16391)**
-  * Waist: **[\[Clutch of Andros\]](http://db.vanillagaming.org/?item=13956)**, **[\[Oddly Magical Belt\]](http://db.vanillagaming.org/?item=18475)**, or **[\[Belt of the Archmage\]](http://db.vanillagaming.org/?item=18405)**
+  * Waist: **[\[Stormpike Cloth Girdle\]](http://db.vanillagaming.org/?item=19094)**, **[\[Oddly Magical Belt\]](http://db.vanillagaming.org/?item=18475)**, or **[\[Belt of the Archmage\]](http://db.vanillagaming.org/?item=18405)**
   * Legs: **[\[Skyshroud Leggings\]](http://db.vanillagaming.org/?item=13170)**
     * Enchant: **[\[Arcanum of Focus\]](http://db.vanillagaming.org/?item=18330)**
   * Feet: **[\[Riptide Shoes\]](http://db.vanillagaming.org/?item=18307)** or **[\[Knight-Lieutenant's Silk Boots\]](http://db.vanillagaming.org/?item=16369)**
@@ -37,10 +37,10 @@ There's a huge difference in damage output between a mage just hitting 60 and a 
   * Trinkets: **[\[Eye of the Beast\]](http://db.vanillagaming.org/?item=13968)** and **[\[Briarwood Reed\]](http://db.vanillagaming.org/?item=12930)**
   * 2 Handed Weapon: **[\[Rod of the Ogre Magi\]](http://db.vanillagaming.org/?item=18534)**
     * Enchant: **[\[Major Intellect\]](http://db.vanillagaming.org/?spell=20036)**
-  * 1 Handed Weapon and Offhand: **[\[Inventor's Focal Sword\]](http://db.vanillagaming.org/?item=17719)** and **[\[Spirit of Aquementas\]](http://db.vanillagaming.org/?item=11904)**
-  * Wand: **[\[Freezing Shard\]](http://db.vanillagaming.org/?item=10572)**, **[\[Bonecreeper Stylus\]](http://db.vanillagaming.org/?item=13938)**, or **[\[Icefury Wand\]](http://db.vanillagaming.org/?item=7514)**
+  * 1 Handed Weapon and Offhand: **[\[Inventor's Focal Sword\]](http://db.vanillagaming.org/?item=17719)** and **[\[Spirit of Aquementas\]](http://db.vanillagaming.org/?item=11904)** or **\[Tome of the Ice Lord\]](http://db.vanillagaming.org/?item=19086)
+  * Wand: **[\[Wand of Biting Cold\]](http://db.vanillagaming.org/?item=19108)**
 
- (note: the statistics from the vanillagaming website are from patch 1.12.  Elysium is currently on patch 1.3 so the stats for the items are different. You can see the current stats in game by deleting your "wdb" folder in your warcraft installation.)
+ (note: the statistics from the vanillagaming website are from patch 1.12.  Elysium is currently on patch 1.5 so the stats for the items are different. You can see the current stats in game by deleting your "wdb" folder in your warcraft installation.)
 
 ## Bring consumables to the raid.
 
