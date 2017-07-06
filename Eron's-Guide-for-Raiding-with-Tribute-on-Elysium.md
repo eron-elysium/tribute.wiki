@@ -57,7 +57,7 @@ Priests, Hunters, Warlocks, Druids, and Paladins are entitled to be buffed with 
 
 The default UI makes monitoring your assigned class very easy.  Simply go to the raid interface and drag the class name for anyone in the raid who is of the class you've been assigned.  That will create a window for that class.  You can right click on that window and specify that buffs be displayed instead of debuffs.
 
-# Be as alert for trash as you are for the bosses.
+## Be as alert for trash as you are for the bosses.
 
 We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golemagg is actually **less** important than trash is in terms of how much attention it requires from you.
 
