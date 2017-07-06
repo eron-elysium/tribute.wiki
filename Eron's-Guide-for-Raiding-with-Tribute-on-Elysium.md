@@ -93,7 +93,9 @@ We never wiped on Golemagg and we have wiped on trash dozens of times.  So Golem
 
 ## Optimize your gear.
 
-Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:  `D = (446.5 + 0.814 × s) × (1 + c / 100) × (1 - m / 100)`.
+Your primary stats from gear will be crit, hit, and spell damage.  Intellect is far less important.  To properly balance them the simplest math to examine is this formula:
+
+`D = (446.5 + 0.814 × s) × (1 + c / 100) × (1 - m / 100)`
 
   * `s` is your bonus spell damage.
   * `c` is your critical strike percentage.  All mages start with `2 + intellect / 59.5` critical strike percentage.
