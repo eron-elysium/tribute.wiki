@@ -21,7 +21,7 @@ Netherwind (all have 1 value)
 
 | Slot | Awardees |
 |---|---|
-| Head | Gumbanski, Hammy, Joliette, Kotis, Lyanna |
+| Head | Drpimpolho, Gumbanski, Hammy, Joliette, Kotis, Lyanna |
 | Shoulders | |
 | Chest | |
 | Wrists | |
