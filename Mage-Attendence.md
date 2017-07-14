@@ -1,5 +1,7 @@
 | Date | Raid | Mages |
 | --- | --- | ---
+|2017 Jun 07 | Onyxia | Chillary, Drpimpolho **\[Netherwind Crown\]**, Eron, Gumbanski, Hammy, Lyanna |
+|2017 Jul 07 | Ragnaros | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Lyanna | 
 |2017 Jun 30 | Onyxia | Drpimpolho, Eron, Gumbanski **\[Sapphiron Drape\]**, Joliette |
 |2017 Jun 30 | Ragnaros | Drpimpolho, Eron, Gumbanski, Joliette | 
 |2017 Jun 27 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Lyanna |
