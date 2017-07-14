@@ -10,12 +10,12 @@ Arcanist (all have 0 value)
 |---|---|
 | Head | Eron, Hammy, Joliette |
 | Shoulders | Gumbanski|
-| Chest | Chillary, Hammy, Kotis |
+| Chest | Chillary, Hammy |
 | Wrists | Gumbanski |
 | Hands | Drpimpolho |
 | Waist | Hammy, Joliette |
-| Legs | Drpimpolho, Kotis |
-| Feet | Chillary, Drpimpolho, Eron, Kotis, Lyanna |
+| Legs | Drpimpolho |
+| Feet | Chillary, Drpimpolho, Eron, Lyanna |
 
 Netherwind (all have 1 value)
 
@@ -27,7 +27,7 @@ Netherwind (all have 1 value)
 | Wrists | |
 | Hands | |
 | Waist | |
-| Legs | Eron, Hammy |
+| Legs | Eron, Hammy, Gumbanski |
 | Feet | |
 
 Non-set Items Available Jun 28
