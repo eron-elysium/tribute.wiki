@@ -1,6 +1,6 @@
 | Date | Raid | Mages |
 | --- | --- | ---
-|2017 Jul 21 | Chromaggus | Chillary, Drpimpolho, Eron, Hammy, Joliette |
+|2017 Jul 21 | Chromaggus | Chillary, Drpimpolho, Eron, Hammy, Joliette* |
 |2017 Jul 14 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Lyanna |
 |2017 Jul 14 | Ragnaros | Chillary, Drpimpolho, Eron, Gumbanski **\[Netherwind Pants\]**, Hammy, Joliette, Lyanna |
 |2017 Jul 07 | Onyxia | Chillary, Drpimpolho **\[Netherwind Crown\]**, Eron, Gumbanski, Hammy, Lyanna |
