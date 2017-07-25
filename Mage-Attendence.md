@@ -1,5 +1,7 @@
 | Date | Raid | Mages |
 | --- | --- | ---
+|2017 Jul 25 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette |
+|2017 Jul 25 | Gahennas | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Lyanna |
 |2017 Jul 25 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette |
 |2017 Jul 22 | Onyxia | Drpimpolho, Eron, Gumbanski, Hammy, Joliette |
 |2017 Jul 21 | Chromaggus | Chillary, Drpimpolho, Eron, Hammy, Joliette* |
