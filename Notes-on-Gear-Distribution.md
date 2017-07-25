@@ -51,7 +51,7 @@ Non-set Items Available in Blackwing Lair (launching near the end of July)
 |---|---|---|---|---|
 | Staff of the Shadow Flame | Two Hands | 7 | 84 spell power, 2 crit, 29 int, 24 stam, 18 spirit |
 | Neltharion's Tear | Trinket | 5 | 44 spell power, 2 hit |
-| Claw of Chromaggus | Main Hand | 5 | 64 spell power, 4 mp5, 17 int, 7 stam |
+| Claw of Chromaggus | Main Hand | 5 | 64 spell power, 4 mp5, 17 int, 7 stam | *Dirtyy*
 | Mind Quickening Gem | Trinket | 5 | on use 33% haste for 20 seconds with 5 minute cooldown |
 | Mish'undare | Head | 4 | 35 spell power, 2 crit, 24 int, 15 stam, 9 spirit |
 | Ringo's Blizzard Boots | Feet | 3 | 40 spell power, 1 hit, 12 int, 11 stam |
