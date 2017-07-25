@@ -44,6 +44,7 @@ Non-set Items Available Jun 28
 | Sapphiron Drape | Back | 1 | 14 spell power, 17 int, 10 stam | Gumbanski
 | Fire Runed Grimoire | Offhand | 1 | 11 spell power, 21 int, 12 stam |
 | Robe of Volatile Power | Chest | 1 | 23 spell power, 2 crit, 15 int, 10 stam, 10 spirit |
+| Choker of Enlightenment | Neck | 1 | | Gumbanski
 
 Non-set Items Available in Blackwing Lair (launching near the end of July)
 
