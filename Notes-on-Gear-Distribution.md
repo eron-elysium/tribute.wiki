@@ -39,7 +39,7 @@ Non-set Items Available Jun 28
 | Choker of the Firelord | Neck | 3 | 34 spell power, 7 int, 7 stam |
 | Mana Igniting Cord | Waist | 2 | 25 spell power, 1 crit, 16 int, 12 stam |
 | Ring of Spellpower | Finger | 1 | 33 spell power |
-| Sorcerous Dagger | Main Hand | 1 | 20 spell power, 17 int, 8 stam |
+| Sorcerous Dagger | Main Hand | 1 | 20 spell power, 17 int, 8 stam | Chillary
 | Staff of Dominance | Two Hands | 1 | 40 spell power, 1 crit, 37 int, 16 stam, 14 spirit | *Truxal*
 | Sapphiron Drape | Back | 1 | 14 spell power, 17 int, 10 stam | Gumbanski
 | Fire Runed Grimoire | Offhand | 1 | 11 spell power, 21 int, 12 stam |
