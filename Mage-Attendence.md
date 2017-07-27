@@ -1,6 +1,6 @@
 | Date | Raid | Mages |
 | --- | --- | ---
-|2017 Jul 26 | Ragnaros | Chillary, **\[Arcanist Crown, Sorcerous Dagger\]**, Drpimpolho, Eron, Hammy |
+|2017 Jul 26 | Ragnaros | Chillary **\[Arcanist Crown, Sorcerous Dagger\]**, Drpimpolho, Eron, Hammy |
 |2017 Jul 25 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette **\[Netherwind Shoulders\]** |
 |2017 Jul 25 | Gahennas | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette, Lyanna |
 |2017 Jul 25 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette |
