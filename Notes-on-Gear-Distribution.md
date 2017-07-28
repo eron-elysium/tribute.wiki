@@ -24,7 +24,7 @@ Netherwind (all have 1 value)
 | Head | Drpimpolho, Gumbanski, Hammy, Joliette, Lyanna |
 | Shoulders | Joliette |
 | Chest | |
-| Wrists | |
+| Wrists | Gumbanski |
 | Hands | |
 | Waist | |
 | Legs | Eron, Hammy, Gumbanski |
