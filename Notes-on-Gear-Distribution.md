@@ -8,7 +8,7 @@ Arcanist (all have 0 value)
 
 | Slot | Awardees |
 |---|---|
-| Head | Eron, Chillary, Hammy, Joliette |
+| Head | Chillary, Eron, Hammy, Joliette |
 | Shoulders | Gumbanski|
 | Chest | Chillary, Hammy |
 | Wrists | Gumbanski |
