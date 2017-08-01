@@ -12,7 +12,7 @@ Arcanist (all have 0 value)
 | Shoulders | Gumbanski|
 | Chest | Chillary, Hammy |
 | Wrists | Gumbanski |
-| Hands | Drpimpolho |
+| Hands | Chillary, Drpimpolho |
 | Waist | Hammy, Joliette |
 | Legs | Drpimpolho |
 | Feet | Chillary, Drpimpolho, Eron, Lyanna |
