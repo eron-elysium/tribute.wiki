@@ -36,7 +36,7 @@ Non-set Items Available Jun 28
 |---|---|---|---|---|
 | Azuresong Mageblade | Main Hand | 4 | 40 spell power, 1 crit, 12 int, 7 stam | Eron
 | Talisman of Ephemeral Power | Trinket | 3 | on use 150 spell power for 15 seconds with 90 second cooldown |
-| Choker of the Firelord | Neck | 3 | 34 spell power, 7 int, 7 stam |
+| Choker of the Firelord | Neck | 3 | 34 spell power, 7 int, 7 stam | Hammy
 | Mana Igniting Cord | Waist | 2 | 25 spell power, 1 crit, 16 int, 12 stam |
 | Ring of Spellpower | Finger | 1 | 33 spell power |
 | Sorcerous Dagger | Main Hand | 1 | 20 spell power, 17 int, 8 stam | Chillary
