@@ -1,7 +1,7 @@
 | Date | Raid | Mages |
 | --- | --- | ---
-|2017 Aug 01 | Onyxia | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette |
-|2017 Aug 01 | Ragnaros | Chillary **\[Arcanist Gloves\]**, Drpimpolho, Eron, Gumbanski, Hammy **\[Choker of the Firelord\]**, Joliette |
+|2017 Aug 01 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Joliette |
+|2017 Aug 01 | Ragnaros | Chillary **\[Arcanist Gloves\]**, Drpimpolho, Eron, Hammy **\[Choker of the Firelord\]**, Joliette |
 |2017 Aug 01 | Nefarian | Chillary, Drpimpolho, Eron, Gumbanski, Hammy, Joliette |
 |2017 Jul 28 | Chromaggus | Chillary, Drpimpolho, Eron, Gumbanski **\[Netherind Bindings\]**, Hammy, Joliette |
 |2017 Jul 26 | Ragnaros | Chillary **\[Arcanist Crown, Sorcerous Dagger\]**, Drpimpolho, Eron, Hammy |
