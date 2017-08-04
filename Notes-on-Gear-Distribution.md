@@ -60,7 +60,7 @@ Non-set Items Available in Blackwing Lair (launching near the end of July)
 | Mantle of the Blackwing Cabal | Shoulder | 2 | 34 spell power, 16 int, 12 stam |
 | Bracers of Arcane Accuracy | Wrists | 2 | 21 spell power, 1 hit, 12 int, 9 stam |
 | Band of Forced Concentration | Finger | 2 | 21 spell power, 1 hit, 12 int, 9 stam |
-| Angelista's Grasp | Waist | 2 | 2 hit, 20 int, 17 stam, 13 spirit |
 | Cloak of the Broodlord | Back | 2 | 28 spell power, 14 int, 10 stam |
+| Angelista's Grasp | Waist | 1 | 2 hit, 20 int, 17 stam, 13 spirit |
 | Dragon's Touch | Wand | 1 | 6 spell power, 12 int, 7 stam |
 | Shadow Wing Focus Staff | Two Hands | 1 | 56 spell power, 40 int, 22 stam, 17 spirit |
