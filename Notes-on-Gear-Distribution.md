@@ -43,7 +43,7 @@ Non-set Items Available Jun 28
 | Staff of Dominance | Two Hands | 1 | 40 spell power, 1 crit, 37 int, 16 stam, 14 spirit | *Truxal*
 | Sapphiron Drape | Back | 1 | 14 spell power, 17 int, 10 stam | Gumbanski
 | Fire Runed Grimoire | Offhand | 1 | 11 spell power, 21 int, 12 stam |
-| Robe of Volatile Power | Chest | 1 | 23 spell power, 2 crit, 15 int, 10 stam, 10 spirit |
+| Robe of Volatile Power | Chest | 1 | 23 spell power, 2 crit, 15 int, 10 stam, 10 spirit | *Missdrizzle*
 | Choker of Enlightenment | Neck | 1 | | Gumbanski
 
 Non-set Items Available in Blackwing Lair (launching near the end of July)
@@ -60,7 +60,7 @@ Non-set Items Available in Blackwing Lair (launching near the end of July)
 | Mantle of the Blackwing Cabal | Shoulder | 2 | 34 spell power, 16 int, 12 stam |
 | Bracers of Arcane Accuracy | Wrists | 2 | 21 spell power, 1 hit, 12 int, 9 stam |
 | Band of Forced Concentration | Finger | 2 | 21 spell power, 1 hit, 12 int, 9 stam | Eron
-| Cloak of the Broodlord | Back | 2 | 28 spell power, 14 int, 10 stam |
+| Cloak of the Broodlord | Back | 2 | 28 spell power, 14 int, 10 stam | *Mmejean*
 | Angelista's Grasp | Waist | 1 | 2 hit, 20 int, 17 stam, 13 spirit |
 | Dragon's Touch | Wand | 1 | 6 spell power, 12 int, 7 stam |
 | Shadow Wing Focus Staff | Two Hands | 1 | 56 spell power, 40 int, 22 stam, 17 spirit |
