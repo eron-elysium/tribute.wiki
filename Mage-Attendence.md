@@ -1,5 +1,7 @@
 | Date | Raid | Mages |
 | --- | --- | ---
+|2017 Aug 11 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Gumbanski, Joliette
+|2017 Aug 11 | Nefarian | Chillary, Drpimpolho, Eron **\[Band of Forced Concentration\]**, Hammy, Gumbanski, Joliette
 |2017 Aug 08 | Ragnaros | Chillary **\[Azuresong Mageblade\]**, Drpimpolho, Eron, Hammy, Gumbanski, Joliette
 |2017 Aug 04 | Nefarian | Chillary **\[Mish'undare\]**, Drpimpolho **\[Staff of the Shadow Flame\]**, Eron, Hammy, Gumbanski
 |2017 Aug 01 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Joliette |
