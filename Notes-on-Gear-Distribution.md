@@ -43,7 +43,7 @@ Non-set Items Available Jun 28
 | Staff of Dominance | Two Hands | 1 | 40 spell power, 1 crit, 37 int, 16 stam, 14 spirit | *Truxal*
 | Sapphiron Drape | Back | 1 | 14 spell power, 17 int, 10 stam | Gumbanski
 | Fire Runed Grimoire | Offhand | 1 | 11 spell power, 21 int, 12 stam |
-| Robe of Volatile Power | Chest | 1 | 23 spell power, 2 crit, 15 int, 10 stam, 10 spirit | *Missdrizzle*
+| Robe of Volatile Power | Chest | 1 | 23 spell power, 2 crit, 15 int, 10 stam, 10 spirit | *Missdrizzle*, *Zakharia*
 | Choker of Enlightenment | Neck | 1 | | Gumbanski
 
 Non-set Items Available in Blackwing Lair (launching near the end of July)
