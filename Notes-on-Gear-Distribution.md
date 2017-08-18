@@ -8,13 +8,13 @@ Arcanist (all have 0 value)
 
 | Slot | Awardees |
 |---|---|
-| Head | Chillary, Eron, Hammy, Joliette |
-| Shoulders | Gumbanski|
+| Head | Chillary, Eron, Hammy, Joliette, Letitburn |
+| Shoulders | Chillary, Gumbanski |
 | Chest | Chillary, Hammy |
 | Wrists | Gumbanski |
 | Hands | Chillary, Drpimpolho |
 | Waist | Hammy, Joliette |
-| Legs | Drpimpolho |
+| Legs | Drpimpolho, Chillary |
 | Feet | Chillary, Drpimpolho, Eron, Lyanna |
 
 Netherwind (all have 1 value)
@@ -25,9 +25,9 @@ Netherwind (all have 1 value)
 | Shoulders | Joliette |
 | Chest | |
 | Wrists | Gumbanski |
-| Hands | |
+| Hands | Gumbanski |
 | Waist | |
-| Legs | Eron, Hammy, Gumbanski |
+| Legs | Eron, Hammy, Gumbanski, Joliette |
 | Feet | |
 
 Non-set Items Available Jun 28
@@ -40,7 +40,7 @@ Non-set Items Available Jun 28
 | Mana Igniting Cord | Waist | 2 | 25 spell power, 1 crit, 16 int, 12 stam |
 | Ring of Spellpower | Finger | 1 | 33 spell power |
 | Sorcerous Dagger | Main Hand | 1 | 20 spell power, 17 int, 8 stam | Chillary
-| Staff of Dominance | Two Hands | 1 | 40 spell power, 1 crit, 37 int, 16 stam, 14 spirit | *Truxal*
+| Staff of Dominance | Two Hands | 1 | 40 spell power, 1 crit, 37 int, 16 stam, 14 spirit | Joliette, *Truxal*
 | Sapphiron Drape | Back | 1 | 14 spell power, 17 int, 10 stam | Gumbanski
 | Fire Runed Grimoire | Offhand | 1 | 11 spell power, 21 int, 12 stam |
 | Robe of Volatile Power | Chest | 1 | 23 spell power, 2 crit, 15 int, 10 stam, 10 spirit | *Missdrizzle*, *Zakharia*
@@ -51,10 +51,10 @@ Non-set Items Available in Blackwing Lair (launching near the end of July)
 | Item | Slot | Value | Stats | Awardees |
 |---|---|---|---|---|
 | Staff of the Shadow Flame | Two Hands | 7 | 84 spell power, 2 crit, 29 int, 24 stam, 18 spirit | Drpimpolho
-| Neltharion's Tear | Trinket | 5 | 44 spell power, 2 hit |
-| Claw of Chromaggus | Main Hand | 5 | 64 spell power, 4 mp5, 17 int, 7 stam | *Dirtyy*
+| Neltharion's Tear | Trinket | 5 | 44 spell power, 2 hit | *Dirtyy*
+| Claw of Chromaggus | Main Hand | 5 | 64 spell power, 4 mp5, 17 int, 7 stam | *Dirtyy*, Gumbanski
 | Mind Quickening Gem | Trinket | 4 | on use 33% haste for 20 seconds with 5 minute cooldown |
-| Mish'undare | Head | 4 | 35 spell power, 2 crit, 24 int, 15 stam, 9 spirit | Chillary
+| Mish'undare | Head | 4 | 35 spell power, 2 crit, 24 int, 15 stam, 9 spirit | Chillary, Hammy
 | Ringo's Blizzard Boots | Feet | 3 | 40 spell power, 1 hit, 12 int, 11 stam |
 | Master Dragonslayer's Orb | Offhand | 2 | 28 spell power, 14 int, 10 stam |
 | Mantle of the Blackwing Cabal | Shoulder | 2 | 34 spell power, 16 int, 12 stam |
