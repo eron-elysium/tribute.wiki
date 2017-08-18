@@ -1,5 +1,8 @@
 | Date | Raid | Mages |
 | --- | --- | ---
+|2017 Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Hammy **\[Mish'undare\]**, Gumbanski **\[Netherwind Gloves\]**, Letitburn
+|2017 Aug 15 | Onyxia | Chillary **\[Arcanist Leggings]**, Drpimpolho, Eron, Hammy, Gumbanski, Joliette **\[Staff of Dominance, Netherwind Pants\]**, Letitburn **\[Arcanist Crown\]**
+|2017 Aug 15 | Ragnaros | Chillary, Drpimpolho, Eron, Hammy, Gumbanski, Joliette, Letitburn
 |2017 Aug 11 | Onyxia | Chillary, Drpimpolho, Eron, Hammy, Gumbanski, Joliette
 |2017 Aug 11 | Nefarian | Chillary, Drpimpolho, Eron **\[Band of Forced Concentration\]**, Hammy, Gumbanski, Joliette
 |2017 Aug 08 | Ragnaros | Chillary **\[Azuresong Mageblade\]**, Drpimpolho, Eron, Hammy, Gumbanski, Joliette
