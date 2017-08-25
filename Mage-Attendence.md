@@ -1,3 +1,5 @@
+Mage attendance is now being tracked at https://github.com/eron-tribute/magical-damage-gear/wiki/List
+
 | Date | Raid | Mages |
 | --- | --- | ---
 |2017 Aug 18 | Nefarian | Chillary, Drpimpolho, Eron, Hammy **\[Mish'undare\]**, Gumbanski **\[Claw of Chromaggus, Netherwind Gloves\]**, Letitburn
