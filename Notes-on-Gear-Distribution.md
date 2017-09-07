@@ -9,5 +9,5 @@
 | Wrists | Chillary, Gumbanski, Letitburn |
 | Hands | Gumbanski |
 | Waist | |
-| Legs | Eron, Hammy, Gumbanski, Joliette |
+| Legs | Drpimpolho, Eron, Hammy, Gumbanski, Joliette |
 | Feet | |
